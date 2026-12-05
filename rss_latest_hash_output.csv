@@ -9,6 +9,7 @@ data,titolo,codice,id_hash,link
 2026-11-30,Annuario statistico italiano dinamico,EDINOV202605,b2f0fc6843a22055c1bf1932a0ad16a9,https://www.istat.it/produzione-editoriale/annuario-statistico-italiano-dinamico/
 2026-11-26,Profili economici e finanziari dei piccoli comuni,EDINOV202603,80a0f961ac9a86b08628fddb34326a53,https://www.istat.it/produzione-editoriale/profili-economici-e-finanziari-dei-piccoli-comuni/
 2026-11-25,Le disuguaglianze sociali nelle cause di morte in Italia,EDINOV202602,219ae2fcde4e57841b431c816e594382,https://www.istat.it/produzione-editoriale/le-disuguaglianze-sociali-nelle-cause-di-morte-in-italia/
+2026-11-23,Flussi turistici – III trimestre 2026,STANCLNOV2026,695889f9dcef01b18f3ae109ce9193d8,https://www.istat.it/comunicato-stampa/flussi-turistici-iii-trimestre-2026/
 2026-11-19,I diritti dei bambini e degli adolescenti,EDINOV202601,d6e2637219aee888ffb71b2209450727,https://www.istat.it/produzione-editoriale/bambini/
 2026-11-17,Prezzi al consumo – Ottobre 2026,PRECONOTT2026,fb42bb4c8403ea31b25a9690c8a79ef0,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-ottobre-2026/
 2026-11-11,Produzione industriale – Settembre 2026,PROINDSET2026,8b73895ad91f93b9c568fb3065c50a22,https://www.istat.it/comunicato-stampa/produzione-industriale-settembre-2026/
@@ -28,7 +29,9 @@ data,titolo,codice,id_hash,link
 2026-09-23,La popolazione senzatetto a Roma: Indagine Point in Time,EDISET202602,17e265d0b8ee374a3d02cb9d78db90d6,https://www.istat.it/produzione-editoriale/la-popolazione-senzatetto-a-roma-indagine-point-in-time/
 2026-09-23,I cambiamenti della popolazione,EDISET202603,e72749665166d49576055d17a3cb795d,https://www.istat.it/produzione-editoriale/popolazione/
 2026-09-16,Prezzi al consumo – Agosto 2026,PRECONAGO2026,75d51cd5650166345300fbcd873a0cad,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-agosto-2026/
+2026-09-14,Flussi turistici – II trimestre 2026,STANCLSET2026,461dc9ca52284055a6c804825c0ba6b0,https://www.istat.it/comunicato-stampa/flussi-turistici-ii-trimestre-2026/
 2026-09-10,Produzione industriale – Luglio 2026,PROINDLUG2026,ba4ca24fc5921721f1077c217d8baa13,https://www.istat.it/comunicato-stampa/produzione-industriale-luglio-2026/
+2026-09-03,Gli italiani residenti all’estero – Anni 2025,STANCLSET2026,0b45754cb1013ea621966bf7c023c277,https://www.istat.it/comunicato-stampa/gli-italiani-residenti-allestero-anni-2025/
 2026-09-02,"Qualità e statistiche ufficiali: metodi, strumenti e soluzioni all’Istat",EDISET202601,f4940b07191051dfa72a46630515a274,https://www.istat.it/produzione-editoriale/qualita-e-statistiche-ufficiali-metodi-strumenti-e-soluzioni-allistat/
 2026-09-01,Occupati e disoccupati (dati provvisori)- Luglio 2026,OCCDISPROLUG2026,20ad3c563b6f0d9356a7ce061235a3bc,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-luglio-2026/
 2026-09-01,Prezzi al consumo (dati provvisori) – Agosto 2026,PRECONPROAGO2026,682cecdab5597580c2a37f9285ec2683,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-agosto-2026/
@@ -37,11 +40,13 @@ data,titolo,codice,id_hash,link
 2026-08-06,Produzione industriale – Giugno 2026,PROINDGIU2026,3f05758f1ba8c4e5262e6f71802cdd82,https://www.istat.it/comunicato-stampa/produzione-industriale-giugno-2026/
 2026-07-31,Prezzi al consumo (dati provvisori) – Luglio 2026,PRECONPROLUG2026,30d823b8840352073e2143f41a581e26,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-luglio-2026/
 2026-07-30,Occupati e disoccupati (dati provvisori)- Giugno 2026,OCCDISPROGIU2026,6a79e2d5f7c1c958f66f9b0917dad929,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-giugno-2026/
+2026-07-29,Trasformazioni e innovazioni nei consumi elettrici delle città capoluogo – Anno 2024,STANCLLUG2026,8908a94a86b454a7cda9ce44ba899207,https://www.istat.it/comunicato-stampa/trasformazioni-e-innovazioni-nei-consumi-elettrici-delle-citta-capoluogo-anno-2024/
 2026-07-17,Dal Grand tour al turismo di massa,EDILUG202605,7aab2dfff566e3a8d3bd86125cc17b86,https://www.istat.it/produzione-editoriale/turismo/
 2026-07-16,Prezzi al consumo – Giugno 2026,PRECONGIU2026,37d55ab0680b872dd88b4e0e03946fe9,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-giugno-2026/
 2026-07-16,L’apertura internazionale dell’economia,EDILUG202603,3036ba8b2d2bec560279f657e5e4f6e4,https://www.istat.it/produzione-editoriale/apertura-internazionale/
 2026-07-16,Commercio estero e attività internazionali delle imprese – Annuario 2026,EDILUG202604,da12046b0197cb8818f688a704991989,https://www.istat.it/produzione-editoriale/commercio-estero-e-attivita-internazionali-delle-imprese-annuario-2026/
 2026-07-10,Produzione industriale – Maggio 2026,PROINDMAG2026,81f5fbbb52720a94fe28dab8b7f34108,https://www.istat.it/comunicato-stampa/produzione-industriale-maggio-2026/
+2026-07-09,Libri e biblioteche: abitudini di lettura e frequentazione – Anni 2024 e 2025,STANCLLUG2026,28a375a169395f7b6bed8895d003c1b1,https://www.istat.it/comunicato-stampa/libri-e-biblioteche-abitudini-di-lettura-e-frequentazione-anni-2024-e-2025/
 2026-07-08,Rapporto SDGs 2026. Informazioni statistiche per l’Agenda 2030 in Italia,EDILUG202602,5ba838e2b534e55a694b6ed880348254,https://www.istat.it/produzione-editoriale/rapporto-sdgs-2026/
 2026-07-03,La tecnologia e il sistema produttivo,EDILUG202601,127b92804818ad7c8c10eb4718ed4b8b,https://www.istat.it/produzione-editoriale/tecnologia/
 2026-07-02,Occupati e disoccupati (dati provvisori)- Maggio 2026,OCCDISPROMAG2026,9494469dc6f5a585fad65fbde082d8ae,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-maggio-2026/
@@ -51,12 +56,17 @@ data,titolo,codice,id_hash,link
 2026-06-10,Produzione industriale – Aprile 2026,PROINDAPR2026,68990c78e01550a48166ccc93a346941,https://www.istat.it/comunicato-stampa/produzione-industriale-aprile-2026/
 2026-05-29,Occupati e disoccupati (dati provvisori)- Aprile 2026,OCCDISPROAPR2026,3e69ad13b1baa66d4177680de67aa931,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-aprile-2026/
 2026-05-29,Prezzi al consumo (dati provvisori) – Maggio 2026,PRECONPROMAG2026,45a52ecfb91cfc7a152ad2150755d2e9,https://www.istat.it/comunicato-stampa/prezzi-al-consumo-dati-provvisori-maggio-2026/
+2026-05-26,I flussi turistici – I trimestre 2026,VIANCLMAG2026,ed3526db137f3f9358f4e69b6b8d8514,https://www.istat.it/comunicato-stampa/i-flussi-turistici-i-trimestre-2026/
 2026-05-12,Produzione industriale – Marzo 2026,PROINDMAR2026,7c10128e8767b12303e65c882bd7386a,https://www.istat.it/comunicato-stampa/produzione-industriale-marzo-2026/
 2026-04-30,Occupati e disoccupati (dati provvisori)- Marzo 2026,OCCDISPROMAR2026,80c87ba098780980d0099310d85a18a4,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-marzo-2026/
 2026-04-10,Produzione industriale – Febbraio 2026,PROINDFEB2026,9fe5b9289c5e3d1a484c769e03d41b2e,https://www.istat.it/comunicato-stampa/produzione-industriale-febbraio-2026/
 2026-04-01,Occupati e disoccupati (dati provvisori)- Febbraio 2026,OCCDISPROFEB2026,a0d4b1f5f5b8330ed1c7cd0712f1df07,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-febbraio-2026/
 2026-03-13,Produzione industriale – Gennaio 2026,PROINDGEN2026,06a736dc85242dd7c2b6be8a750c1781,https://www.istat.it/comunicato-stampa/produzione-industriale-gennaio-2026/
+2026-03-09,I flussi turistici – Anno 2024,VIANCLMAR2026,1849fa291e9518c1266b5df7b6a73d48,https://www.istat.it/comunicato-stampa/i-flussi-turistici-anno-2024/
 2026-03-04,Occupati e disoccupati (dati provvisori)- Gennaio 2026,OCCDISPROGEN2026,e2782c003321c7087bf9cc514e2c1e57,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-gennaio-2026/
+2026-02-25,Smart working: da necessità a nuovo stile di vita – Anno 2023,STANCLFEB2026,ddb7a62d7cedeb47632114d78f660dc5,https://www.istat.it/comunicato-stampa/smart-working-da-necessita-a-nuovo-stile-di-vita/
+2026-02-19,Indicatori del parco veicolare – Anno 2024,STANCLFEB2026,563d28d1d97e852c61ed7856bf80c3a2,https://www.istat.it/comunicato-stampa/indicatori-del-parco-veicolare-anno-2024/
+2026-02-11,Abitazioni occupate – Anni 2021-2023,STANCL2023,0db4d8dde0032968f4be55d1b266ff43,https://www.istat.it/comunicato-stampa/abitazioni-occupate/
 2026-02-11,Produzione industriale – Dicembre 2025,PROINDDIC2025,23b5ce20ba2c0e68903b4bcb12f04966,https://www.istat.it/comunicato-stampa/produzione-industriale-dicembre-2025/
 2026-01-30,Occupati e disoccupati (dati provvisori) – Dicembre 2025,OCCDISPRODIC2025,2e378a32a2d8a44dca608d185e92ac1c,https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-dicembre-2025/
 2026-01-15,Produzione industriale – Novembre 2025,PROINDNOV2025,70917a76d8feb620504ec8fb9a785f42,https://www.istat.it/comunicato-stampa/produzione-industriale-novembre-2025/
@@ -66,16 +76,24 @@ data,titolo,codice,id_hash,link
 2025-10-21,Natalità e fecondità della popolazione residente –  Anno 2024,NATFEC2024,db3ee499ad906a323a3fbf565aa265dc,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2024/
 2025-10-14,La povertà in Italia – Anno 2024,POVPOV2024,70050490cd3887805156cb5c74d3aa09,https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2024/
 2025-07-14,Le condizioni di vita dei minori – Anno 2024,POVPOV2024,4a14a025a1c6268eb6a617c3a4a8d154,https://www.istat.it/comunicato-stampa/le-condizioni-di-vita-dei-minori-anno-2024/
+2025-03-06,Flussi turistici – IV trimestre 2024,VIANCLMAR2025,f410e0930976d69db4d99d6a85d4570f,https://www.istat.it/comunicato-stampa/flussi-turistici-iv-trimestre-2024/
+2024-11-27,Flussi turistici terzo trimestre 2024,VIANCLNOV2024,29f57914e70b851cd072203e00f1f152,https://www.istat.it/comunicato-stampa/flussi-turistici-terzo-trimestre-2024/
+2024-11-27,I flussi turistici – Anno 2023,VIANCLNOV2024,4f35d947179931dce0f14d2a5b2168e4,https://www.istat.it/comunicato-stampa/i-flussi-turistici-anno-2023/
 2024-10-21,Natalità e fecondità della popolazione residente –  Anno 2023,NATFEC2023,138dca5bd19c1abca037011e6aa7a72d,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2023/
 2024-10-17,La povertà in Italia – Anno 2023,POVPOV2023,017c821c0afb9b1bdc48b540d41daed3,https://www.istat.it/comunicato-stampa/la-poverta-in-italia-anno-2023/
+2024-06-03,Andamento turistico in Italia,VIANCLGIU2024,959e11ad2d7d13f3dac8ae008ed4fddc,https://www.istat.it/comunicato-stampa/landamento-turistico-in-italia-prime-evidenze-del-2023/
+2024-04-08,Viaggi e vacanze in Italia e all’estero - Anno 2023,VIANCLAPR2024,d6166941adc167501bcc50685ec91f93,https://www.istat.it/comunicato-stampa/viaggi-e-vacanze-in-italia-e-allestero-anno-2023/
 2024-03-24,Povertà assoluta e spese per consumi,POVPOVMAR2024,c861993d282023a50f763b30b510e299,https://www.istat.it/comunicato-stampa/poverta-assoluta-e-spese-per-consumi/
 2023-12-05,Condizioni di vita dei minori - Anno 2022,POVPOV2022,824d8e64cfda0963e6ae6cc07f387407,https://www.istat.it/comunicato-stampa/le-condizioni-di-vita-dei-minori-anno-2022/
 2023-10-25,Natalità e fecondità della popolazione residente - Anno 2022,NATFEC2022,b95dd7ebc8cd763c47b554de5a303598,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2022/
 2023-10-24,La povertà in Italia - Anno 2022,POVPOV2022,4661aa7f8f428644ea68711b1e55a174,https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sulla-poverta-anno-2022/
 2023-04-19,Nota informativa povertà e spese famiglie - Anno 2022,POVPOV2022,b62295e6231c529523e538bc9d62e52e,https://www.istat.it/comunicato-stampa/nota-informativa-poverta-e-spese-famiglie-anno-2022/
+2023-04-18,Viaggi e vacanze in Italia e all’estero,VIANCLAPR2023,0d53342e015587512db4df8ef83c06ee,https://www.istat.it/comunicato-stampa/viaggi-e-vacanze-in-italia-e-allestero-anno-2022/
 2022-12-18,Natalità e fecondità - Anno 2021,NATFEC2021,28cfe23b81248f9329d8a4e5951da8fe,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2021/
 2022-06-14,La povertà in Italia,POVPOVGIU2022,5b01d1b3ac47fc92c9281cd1ed1283b9,https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sulla-poverta-anno-2021/
+2022-04-10,Viaggi e vacanze in Italia e all’estero,VIANCLAPR2022,2968a3bc6587915c6682313495abe864,https://www.istat.it/comunicato-stampa/viaggi-e-vacanze-in-italia-e-allestero-anno-2021/
 2022-03-07,Stime preliminari povertà assoluta e delle spese per consumi,POVPOVMAR2022,65917792cc9da838e60c4b2904ffb716,https://www.istat.it/comunicato-stampa/stime-preliminari-poverta-assoluta-e-delle-spese-per-consumi-anno-2021/
+2022-01-13,IL CONTO SATELLITE DEL TURISMO IN ITALIA – ANNO 2019,VIANCLGEN2022,543de973a596e6b707996d04ff26ccb6,https://www.istat.it/tavole-di-dati/il-conto-satellite-del-turismo-in-italia-anno-2019/
 2021-12-13,Natalità e fecondità - Anno 2020,NATFEC2020,26f2900d11c511c13dd28603683950e7,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2020/
 2021-06-15,La povertà in Italia,POVPOVGIU2021,662c0d3230c3d4e7b9d07283ae2b6deb,https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sulla-poverta-anno-2020/
 2020-12-20,Natalità e fecondità,NATFECDIC2020,63f8a382959215d343fd10e065dea575,https://www.istat.it/comunicato-stampa/natalita-e-fecondita-della-popolazione-residente-anno-2019/

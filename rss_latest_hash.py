@@ -17,6 +17,8 @@ FEED_PREFIX_MAP: dict[str, str] = {
     "poverta-relativa-e-assoluta": "POV",
     "natalita-e-fecondita": "NAT",
     "produzione-editoriale": "EDI",
+    "viaggi-e-vacanze": "VIA",
+    "statistiche-today": "STA",
 }
 
 TITLE_CODE_RULES: list[tuple[str, str]] = [
