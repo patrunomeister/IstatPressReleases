@@ -1535,16 +1535,17 @@
       {
         "offset_days": 14,
         "due_date": "2026-12-07",
-        "status": "pending",
+        "status": "skipped",
         "attempts": 0,
-        "executed_at": null
+        "executed_at": null,
+        "skipped_at": "2026-12-08T05:55:00.034840"
       },
       {
         "offset_days": 15,
         "due_date": "2026-12-08",
-        "status": "pending",
+        "status": "done",
         "attempts": 0,
-        "executed_at": null
+        "executed_at": "2026-12-08T05:55:02.251750"
       },
       {
         "offset_days": 16,
