@@ -1550,9 +1550,9 @@
       {
         "offset_days": 16,
         "due_date": "2026-12-09",
-        "status": "pending",
+        "status": "done",
         "attempts": 0,
-        "executed_at": null
+        "executed_at": "2026-12-09T02:46:12.196492"
       },
       {
         "offset_days": 17,
