@@ -1,5 +1,7 @@
 # IstatPressReleases
 
+[Italiano](README.md) | [English](README.en.md)
+
 Monitoraggio dei comunicati stampa Istat: raccolta dal feed RSS, estrazione
 del testo, verifica antiplagio tramite Copyscape (con pianificazione nel
 tempo), archiviazione in un database SQLite ed esposizione dei risultati
@@ -435,12 +437,13 @@ sulla root del progetto.
 ## Esecuzione automatica con GitHub Actions
 
 Il workflow [`.github/workflows/pipeline.yml`](.github/workflows/pipeline.yml)
-esegue ogni giorno alle 20:00 (ora italiana, estiva) — e manualmente dalla
-tab *Actions* — il comando `python run_pipeline.py --filter filter.txt`
-sul branch `main`, poi committa i file aggiornati (CSV, stato dello
-scheduler, database SQLite). Richiede i secrets `COPYSCAPE_USERNAME` e
-`COPYSCAPE_API_KEY`. Per cambiare i comunicati monitorati basta modificare
-`filter.txt` (formato `link,codice_man`) su `main`.
+esegue ogni giorno alle 16:00 UTC (17:00 in Italia in inverno, 18:00 in
+estate) — e manualmente dalla tab *Actions* — il comando
+`python run_pipeline.py --filter filter.txt` sul branch `main`, poi committa
+i file aggiornati (CSV, stato dello scheduler, database SQLite). Richiede i
+secrets `COPYSCAPE_USERNAME` e `COPYSCAPE_API_KEY`. Per cambiare i comunicati
+monitorati basta modificare `filter.txt` (formato `link,codice_man`) su
+`main`.
 
 ## REST API — `api/main.py`
 
